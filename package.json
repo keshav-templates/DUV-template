@@ -10,7 +10,7 @@
   },
   "devDependencies": {
     "@0x-jerry/unocss-preset-daisyui": "^0.2.3",
-    "daisyui": "^5.5.14",
+    "daisyui": "^5.7.22",
     "typescript": "~5.9.3",
     "vite": "npm:rolldown-vite@7.1.14"
   },
